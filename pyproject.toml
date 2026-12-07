@@ -16,7 +16,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "coverage==7.18.0",
-    "pylint==4.1.4",
+    "pylint==4.1.5",
 ]
 
 [tool.uv]
