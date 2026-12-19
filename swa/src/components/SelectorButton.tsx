@@ -43,7 +43,15 @@ export default function SelectorButton({
           <>
             <p className="leading-7">{sentence}</p>
             {translation ? (
-              <p className="text-sm text-base-content/60">{translation}</p>
+              <p
+                className={`text-sm ${
+                  variant === "primary"
+                    ? "text-primary-content/80"
+                    : "text-base-content/60"
+                }`}
+              >
+                {translation}
+              </p>
             ) : (
               <div className="skeleton h-5 w-full" />
             )}
