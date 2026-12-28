@@ -11,7 +11,7 @@
   "dependencies": {
     "@azure/msal-browser": "^5.31.2",
     "@azure/msal-react": "^5.9.0",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "clsx": "^2.1.1",
     "jotai": "^3.1.0",
     "lucide-react": "^1.94.0",
